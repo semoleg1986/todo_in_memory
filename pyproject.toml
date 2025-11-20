@@ -1,0 +1,15 @@
+[project]
+name = "todo-in-memoryr"
+version = "0.1.0"
+description = "ToDo (in-memory)"
+requires-python = ">=3.11"
+
+[tool.black]
+line-length = 88
+target-version = ['py311']
+
+[tool.isort]
+profile = "black"
+line_length = 88
+multi_line_output = 3
+include_trailing_comma = true
