@@ -1,0 +1,15 @@
+pytest
+
+black
+isort
+flake8
+mypy
+
+pre-commit
+
+fastapi
+uvicorn
+pydantic
+pydantic_settings
+pydantic[email]
+httpx
